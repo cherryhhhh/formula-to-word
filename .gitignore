@@ -1,0 +1,18 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Generated documents (outputs, not sources)
+*.docx
+
+# Virtual environments / editors
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+*.bak
+
+# Local build / distribution artifacts
+dist/
+build/
